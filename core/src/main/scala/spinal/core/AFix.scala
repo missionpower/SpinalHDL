@@ -455,7 +455,7 @@ class AFix(val maxRaw: BigInt, val minRaw: BigInt, val exp: Int) extends MultiDa
    * @return Quotient
    */
   def /(right: AFix): AFix = {
-    SpinalWarning("Fixed-point division is not finalized and not recommended for use!\n" + ScalaLocated.long)
+//    SpinalWarning("Fixed-point division is not finalized and not recommended for use!\n" + ScalaLocated.long)
     val (xMin, xMax) = if (right.signed) {
       (minRaw.min(-maxRaw), maxRaw.max(-minRaw))
     } else {
